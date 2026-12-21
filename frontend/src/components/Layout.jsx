@@ -84,9 +84,9 @@ export default function Layout() {
     <div className="shell">
       <aside className={`sidebar ${menuOpen ? 'open' : ''}`}>
         <div className="brand">
-          <div className="brand-mark">FG</div>
+          <img src="/freshguard-logo.svg" alt="FreshGuard" className="brand-logo" />
           <div className="brand-text">
-            <strong>Divy@Guard</strong>
+            <strong>FreshGuard-AI</strong>
             <small>Cold-chain workspace</small>
           </div>
         </div>

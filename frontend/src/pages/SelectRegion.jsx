@@ -51,7 +51,7 @@ export default function SelectRegion() {
               <ArrowLeft size={14} /> {isLoggedAdmin ? 'Back to dashboard' : 'Back to login'}
             </Link>
             <div className="row" style={{ gap: 10, marginBottom: 4 }}>
-              <div className="brand-mark">FG</div>
+              <img src="/freshguard-logo.svg" alt="FreshGuard" className="brand-logo" />
               <h1 style={{ fontSize: 22, margin: 0 }}>Admin Panel — Select Indian Region</h1>
             </div>
             <p style={{ color: 'var(--text-muted)', margin: 0, fontSize: 13.5 }}>

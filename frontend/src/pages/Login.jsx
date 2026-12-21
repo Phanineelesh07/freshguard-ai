@@ -47,13 +47,19 @@ export default function Login() {
   return (
     <div className="auth-page">
       <div className="auth-card">
-        <div className="brand" style={{ padding: '0 0 18px' }}>
-          <div className="brand-mark">FG</div>
+        <div className="brand" style={{ padding: '0 0 14px' }}>
+          <img src="/freshguard-logo.svg" alt="FreshGuard" className="brand-logo" />
           <div className="brand-text">
             <strong>FreshGuard</strong>
             <small>Cold-chain risk &amp; inspection platform</small>
           </div>
         </div>
+
+        <img
+          src="/freshguard-login-mascot.jpg"
+          alt="FreshGuard coastal inspector checking chilled seafood crate"
+          className="login-mascot"
+        />
 
         {/* Step 1: Choose Panel (Admin → Select Region, Inspector → Username/Passcode) */}
         {showPanelPicker && (

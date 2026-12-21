@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Download, Printer } from 'lucide-react';
-import { api, fmtINR, getToken } from '../api';
+import { api, API_BASE, fmtINR, getToken } from '../api';
 import { useAuth } from '../context/AuthContext';
 import RiskBadge from '../components/RiskBadge';
 
@@ -257,7 +257,7 @@ function ReportsTab() {
   const downloadCsv = async () => {
     const p = new URLSearchParams({ type, format: 'csv' });
     if (risk) p.set('risk', risk);
-    const res = await fetch(`/api/dashboard/reports?${p.toString()}`, {
+    const res = await fetch(`${API_BASE}/api/dashboard/reports?${p.toString()}`, {
       headers: { Authorization: `Bearer ${getToken()}` },
     });
     const blob = await res.blob();

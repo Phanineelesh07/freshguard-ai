@@ -49,13 +49,19 @@ export default function Register() {
   return (
     <div className="auth-page">
       <div className="auth-card">
-        <div className="brand" style={{ padding: '0 0 16px' }}>
-          <div className="brand-mark">FG</div>
+        <div className="brand" style={{ padding: '0 0 12px' }}>
+          <img src="/freshguard-logo.svg" alt="FreshGuard" className="brand-logo" />
           <div className="brand-text">
             <strong>FreshGuard</strong>
             <small>Create your Inspector account</small>
           </div>
         </div>
+
+        <img
+          src="/freshguard-login-mascot.jpg"
+          alt="FreshGuard coastal inspector"
+          className="login-mascot login-mascot-compact"
+        />
 
         {error && <div className="error-box" style={{ marginBottom: 14 }}>{error}</div>}
 

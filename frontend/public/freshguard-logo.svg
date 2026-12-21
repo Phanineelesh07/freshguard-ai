@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071B12"/>
+      <stop offset="55%" stop-color="#0B2E1D"/>
+      <stop offset="100%" stop-color="#124B32"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="28" y1="18" x2="100" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8CEB75"/>
+      <stop offset="48%" stop-color="#16A765"/>
+      <stop offset="100%" stop-color="#087B50"/>
+    </linearGradient>
+    <linearGradient id="fishBody" x1="36" y1="48" x2="94" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#39D6C0"/>
+      <stop offset="55%" stop-color="#45CF79"/>
+      <stop offset="100%" stop-color="#8CEB75"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="32" y1="22" x2="72" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded app badge -->
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <circle cx="102" cy="24" r="22" fill="#39D6C0" opacity="0.16"/>
+  <circle cx="24" cy="108" r="26" fill="#45CF79" opacity="0.14"/>
+
+  <!-- Leaf Shield -->
+  <path d="M64 16L98 29V61C98 85 83 102 64 112C45 102 30 85 30 61V29L64 16Z"
+        fill="url(#shield)" stroke="#C5F5D4" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Shield glossy inner curve -->
+  <path d="M64 21L93 32V59C93 79 80 94 64 103C48 94 35 79 35 59V32L64 21Z"
+        fill="#0B2E1D" fill-opacity="0.22"/>
+  <path d="M36 33L64 22L89 31C72 34 50 48 36 66V33Z" fill="url(#shine)"/>
+
+  <!-- Cute Cartoon Smiling Fish -->
+  <!-- Tail fin -->
+  <path d="M80 62C88 53 96 52 94 62C96 72 88 71 80 62Z" fill="#0F8A54" stroke="#071B12" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Top fin -->
+  <path d="M52 46C55 37 68 38 69 47" fill="#39D6C0" stroke="#071B12" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Body -->
+  <ellipse cx="60" cy="62" rx="22" ry="16" fill="url(#fishBody)" stroke="#071B12" stroke-width="2.2"/>
+  <!-- Belly highlight -->
+  <path d="M44 68C50 74 66 75 74 69" stroke="#F7FFF9" stroke-width="2.6" stroke-linecap="round" opacity="0.65"/>
+  <!-- Side fin -->
+  <path d="M63 63C67 66 66 72 60 70" fill="#8CEB75" stroke="#071B12" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Cute eye -->
+  <circle cx="49" cy="59" r="4.6" fill="#FFFFFF" stroke="#071B12" stroke-width="1.6"/>
+  <circle cx="48" cy="58.5" r="2.5" fill="#071B12"/>
+  <circle cx="47.2" cy="57.4" r="0.9" fill="#FFFFFF"/>
+  <!-- Rosy cheek -->
+  <ellipse cx="53" cy="66" rx="3" ry="1.8" fill="#FB7185" opacity="0.55"/>
+  <!-- Happy smile -->
+  <path d="M41 64C43 67.5 47 67.5 48.5 65.5" stroke="#071B12" stroke-width="1.9" stroke-linecap="round"/>
+
+  <!-- Cute water bubbles -->
+  <circle cx="35" cy="50" r="3" fill="#C5F5D4" stroke="#071B12" stroke-width="1.3"/>
+  <circle cx="40" cy="43" r="1.9" fill="#F7FFF9" opacity="0.9"/>
+
+  <!-- Little frosty sparkle on top right -->
+  <g transform="translate(88, 25)" stroke="#F7FFF9" stroke-width="2.4" stroke-linecap="round">
+    <line x1="0" y1="-8" x2="0" y2="8"/>
+    <line x1="-8" y1="0" x2="8" y2="0"/>
+    <line x1="-5" y1="-5" x2="5" y2="5"/>
+    <line x1="5" y1="-5" x2="-5" y2="5"/>
+  </g>
+</svg>

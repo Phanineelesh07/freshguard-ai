@@ -35,7 +35,7 @@ export default function Passport() {
       <div className="card">
         <div className="row" style={{ justifyContent: 'space-between', marginBottom: 10 }}>
           <div className="row">
-            <div className="brand-mark">FG</div>
+            <img src="/freshguard-logo.svg" alt="FreshGuard" className="brand-logo" />
             <div>
               <strong style={{ fontSize: 15 }}>FreshGuard Digital Passport</strong>
               <div className="mono" style={{ color: 'var(--text-muted)', fontSize: 12 }}>{batch.batchCode}</div>

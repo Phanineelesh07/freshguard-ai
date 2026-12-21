@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 156" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="420" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071B12"/>
+      <stop offset="52%" stop-color="#0B2E1D"/>
+      <stop offset="100%" stop-color="#124B32"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="112" x2="420" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#087B50"/>
+      <stop offset="100%" stop-color="#39D6C0"/>
+    </linearGradient>
+    <linearGradient id="crate" x1="145" y1="78" x2="275" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C5F5D4"/>
+      <stop offset="100%" stop-color="#7CDFA4"/>
+    </linearGradient>
+    <linearGradient id="f1" x1="170" y1="54" x2="225" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#39D6C0"/>
+      <stop offset="100%" stop-color="#16A765"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="255" y1="22" x2="310" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8CEB75"/>
+      <stop offset="100%" stop-color="#16A765"/>
+    </linearGradient>
+    <linearGradient id="thermo" x1="100" y1="26" x2="100" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#39D6C0"/>
+      <stop offset="100%" stop-color="#16A765"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft verdant sky backdrop -->
+  <rect width="420" height="156" rx="16" fill="url(#sky)"/>
+  <circle cx="348" cy="30" r="56" fill="#39D6C0" opacity="0.16"/>
+  <circle cx="72" cy="40" r="52" fill="#45CF79" opacity="0.12"/>
+
+  <!-- Cute decorative sparkles & snowflakes -->
+  <g stroke="#C5F5D4" stroke-width="2" stroke-linecap="round" opacity="0.85">
+    <g transform="translate(56, 36)">
+      <line x1="0" y1="-6" x2="0" y2="6"/><line x1="-6" y1="0" x2="6" y2="0"/>
+      <line x1="-4" y1="-4" x2="4" y2="4"/><line x1="4" y1="-4" x2="-4" y2="4"/>
+    </g>
+    <g transform="translate(362, 46)">
+      <line x1="0" y1="-7" x2="0" y2="7"/><line x1="-7" y1="0" x2="7" y2="0"/>
+      <line x1="-5" y1="-5" x2="5" y2="5"/><line x1="5" y1="-5" x2="-5" y2="5"/>
+    </g>
+  </g>
+  <circle cx="322" cy="24" r="3" fill="#8CEB75" opacity="0.75"/>
+  <circle cx="148" cy="30" r="2.5" fill="#C5F5D4" opacity="0.7"/>
+  <circle cx="386" cy="84" r="2.5" fill="#39D6C0" opacity="0.7"/>
+
+  <!-- Ocean waves -->
+  <path d="M0 120C46 104 94 134 146 118C198 102 252 132 308 116C358 102 392 122 420 112V156H0V120Z" fill="url(#wave1)" opacity="0.85"/>
+  <path d="M0 132C58 118 114 146 176 130C238 114 298 144 360 128C384 122 404 126 420 124V156H0V132Z" fill="#0B2E1D" opacity="0.35"/>
+
+  <!-- Left: Cute smiling thermometer -->
+  <g transform="translate(64, 24)">
+    <rect x="20" y="6" width="22" height="58" rx="11" fill="#F7FFF9" stroke="#071B12" stroke-width="2.4"/>
+    <circle cx="31" cy="70" r="16" fill="#F7FFF9" stroke="#071B12" stroke-width="2.4"/>
+    <rect x="26" y="28" width="10" height="36" rx="5" fill="url(#thermo)"/>
+    <circle cx="31" cy="70" r="10.5" fill="#39D6C0"/>
+    <!-- Cute happy face on bulb -->
+    <circle cx="27.5" cy="68.5" r="1.7" fill="#071B12"/>
+    <circle cx="34.5" cy="68.5" r="1.7" fill="#071B12"/>
+    <path d="M27.5 73C29.5 75.5 32.5 75.5 34.5 73" stroke="#071B12" stroke-width="1.6" stroke-linecap="round"/>
+    <!-- Tick marks -->
+    <line x1="44" y1="20" x2="50" y2="20" stroke="#C5F5D4" stroke-width="2" stroke-linecap="round"/>
+    <line x1="44" y1="32" x2="49" y2="32" stroke="#C5F5D4" stroke-width="2" stroke-linecap="round"/>
+    <line x1="44" y1="44" x2="50" y2="44" stroke="#C5F5D4" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Center: Chilled crate with cute smiling fish & ice cubes -->
+  <!-- Cute smiling fish peeking out -->
+  <g transform="translate(158, 42)">
+    <path d="M62 28C72 16 82 16 80 28C82 40 72 40 62 28Z" fill="#0F8A54" stroke="#071B12" stroke-width="2.2" stroke-linejoin="round"/>
+    <ellipse cx="40" cy="28" rx="26" ry="18" fill="url(#f1)" stroke="#071B12" stroke-width="2.4"/>
+    <path d="M32 11C38 2 50 4 51 12" fill="#8CEB75" stroke="#071B12" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="27" cy="25" r="5" fill="#FFFFFF" stroke="#071B12" stroke-width="1.7"/>
+    <circle cx="26" cy="24.5" r="2.6" fill="#071B12"/>
+    <circle cx="25.2" cy="23.5" r="1" fill="#FFFFFF"/>
+    <ellipse cx="32" cy="32" rx="3.2" ry="1.8" fill="#FB7185" opacity="0.6"/>
+    <path d="M18 30C20.5 34 25 34 26.5 31.5" stroke="#071B12" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Cute ice cubes -->
+  <rect x="160" y="71" width="18" height="16" rx="4" transform="rotate(-12 169 79)" fill="#E6FFFA" stroke="#071B12" stroke-width="1.8"/>
+  <rect x="234" y="69" width="20" height="18" rx="4" transform="rotate(10 244 78)" fill="#E6FFFA" stroke="#071B12" stroke-width="1.8"/>
+
+  <!-- Crate body -->
+  <rect x="148" y="80" width="124" height="44" rx="8" fill="url(#crate)" stroke="#071B12" stroke-width="2.5"/>
+  <rect x="142" y="75" width="136" height="11" rx="5" fill="#F7FFF9" stroke="#071B12" stroke-width="2.4"/>
+  <!-- Crate slats -->
+  <line x1="160" y1="98" x2="260" y2="98" stroke="#124B32" stroke-width="2" stroke-linecap="round" opacity="0.35"/>
+  <line x1="160" y1="111" x2="260" y2="111" stroke="#124B32" stroke-width="2" stroke-linecap="round" opacity="0.35"/>
+  <!-- Mini leaf check on crate -->
+  <circle cx="210" cy="102" r="11" fill="#0B2E1D"/>
+  <path d="M205 102.5L208.5 106L215.5 98.5" stroke="#8CEB75" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right: Cute Fresh Shield with leaf & checkmark -->
+  <g transform="translate(292, 34)">
+    <path d="M30 0L58 11V34C58 53 45 66 30 74C15 66 2 53 2 34V11L30 0Z"
+          fill="url(#badge)" stroke="#071B12" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M30 7L51 15V33C51 47 41 58 30 65C19 58 9 47 9 33V15L30 7Z"
+          fill="#0B2E1D" fill-opacity="0.22"/>
+    <path d="M18 35L27 44L43 26" stroke="#F7FFF9" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
